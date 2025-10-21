@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accountant Dashboard | Peculiar Vine</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f2f5;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #4b0082;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    table {
+      width: 90%;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background: #f2f2f2;
+    }
+    button {
+      background: #4b0082;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin: 10px;
+    }
+    button:hover {
+      background: #5f0cb3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Accountant Dashboard – Peculiar Vine</h1>
+  </header>
+
+  <main>
+    <table>
+      <tr>
+        <th>Date</th>
+        <th>Transaction Description</th>
+        <th>Amount (₦)</th>
+        <th>Type</th>
+      </tr>
+      <tr>
+        <td>2025-10-20</td>
+        <td>Purchase of Office Supplies</td>
+        <td>45,000</td>
+        <td>Expense</td>
+      </tr>
+      <tr>
+        <td>2025-10-21</td>
+        <td>Service Income</td>
+        <td>120,000</td>
+        <td>Income</td>
+      </tr>
+    </table>
+
+    <div style="text-align:center;">
+      <button>Add Record</button>
+      <button>Generate Report</button>
+      <button onclick="window.location.href='index.html'">Logout</button>
+    </div>
+  </main>
+</body>
+</html>
